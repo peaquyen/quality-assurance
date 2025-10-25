@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# build / system
+dist/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
